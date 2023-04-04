@@ -1,43 +1,49 @@
-# [Template] SOP:
+# SOP: File Access
 
 ## Purpose:
 
-> [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.]
-
-This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format.
+> The purpose of this procedure is to set in place the method for file access in the network. All users of the network will comply with methods set in place below. Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
 
 ## Scope:
 
-[What areas of the organization will be affected.]
+This document covers the entirety of EnergyWises users, and outside entities who need to gain case by case access to the network resources.
 
 ## Responsibilities:
 
-> [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.]
+> The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving organizational needs.
+
 
 ## Prerequisites:
 
-> [The information, resources, permissions, etc. required to execute this procedure.]
+Before executing the Network File Access SOP, users must possess a valid login credential and have proper authorization for accessing the specific network resources in question. Additionally, the IT department must maintain up-to-date security standards to facilitate secure file access. An organized system for managing access permissions and a clearly defined data classification scheme are prerequisites to ensure that sensitive information is protected and accessible only to authorized personnel.
 
 ## Procedure:
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+> The procedure for accessing network files consists of the following steps:
+>1. Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
+>2. Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
+>3. After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
 
-- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
+This high-level outline captures the essence of the activity, allowing for flexibility in the implementation details, which may evolve as technology and organizational needs change.]
+
+<!-- - Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
 - Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
 - Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
 - Now revise the flowchart to match the way you have bundled steps and number each steps
 - Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles
+- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles -->
 
 ## References:
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
+The following links were utilized to create this document.
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
+- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md)
+
 ## Definitions:
 
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
+<!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
 
 - Policy -- "why?"; broad, overarching guidance
 - SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
@@ -45,4 +51,6 @@ This document will answer the question "How will you write and organize your SOP
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
+3/12/2021 -- "SOP_Template.md" created by Ethan Denny
+4/4/2023 -- "SOP_Template.md" changed to "SOP: File Access.md" by JAAT (Tyler Housden)
+4/4/2023 -- "SOP: File Access.md" implemented by JAAT (Tyler Housden)
