@@ -2,7 +2,7 @@
 
 ## Purpose:
 
-> The purpose of this procedure is to set in place the method for file access in the network. All users of the network will comply with methods set in place below. Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
+ The purpose of this procedure is to set in place the method for file access in the network. All users of the network will comply with methods set in place below. Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
 
 ## Scope:
 
@@ -10,7 +10,7 @@ This document covers the entirety of EnergyWises users, and outside entities who
 
 ## Responsibilities:
 
-> The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving organizational needs.
+ The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving organizational needs.
 
 
 ## Prerequisites:
@@ -19,10 +19,10 @@ Before executing the Network File Access SOP, users must possess a valid login c
 
 ## Procedure:
 
-> The procedure for accessing network files consists of the following steps:
->1. Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
->2. Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
->3. After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
+ The procedure for accessing network files consists of the following steps:
+1. Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
+2. Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
+3. After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
 
 This high-level outline captures the essence of the activity, allowing for flexibility in the implementation details, which may evolve as technology and organizational needs change.]
 
@@ -31,7 +31,7 @@ This high-level outline captures the essence of the activity, allowing for flexi
 - Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
 - Now revise the flowchart to match the way you have bundled steps and number each steps
 - Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles -->
+- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles --
 
 ## References:
 
@@ -43,7 +43,7 @@ The following links were utilized to create this document.
 
 ## Definitions:
 
-<!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
+<!--  [What words are used throughout this document and procedure which have specific meanings that must be respected.] --
 
 - Policy -- "why?"; broad, overarching guidance
 - SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
