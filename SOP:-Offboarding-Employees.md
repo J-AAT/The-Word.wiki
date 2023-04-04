@@ -1,5 +1,4 @@
-# SOP: Offboarding Employees and Ensuring Access Credentials are Revoked
-
+# SOP: Offboarding Employees and Ensuring Access Credentials are Revoke
 ## Purpose:
 
 This procedure outlines the steps to be taken when an employee leaves the company in order to ensure their access credentials are revoked and to prevent any potential security breaches.
@@ -21,8 +20,6 @@ This procedure applies to all employees who have access to company resources, in
 
 ## Procedure:
 
-> [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
-
 * HR initiates the offboarding process and informs the IT department about the employee's departure using Our Script.
 * IT department logs into the company's system and application management tools to revoke the employee's access credentials using Our Script.
 * IT department removes the employee's account and data from all company systems and applications using Our Script.
@@ -32,14 +29,9 @@ This procedure applies to all employees who have access to company resources, in
 * IT department confirms with HR that all steps have been completed using Our Script.
 
 ## References:
-
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
-
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
 ## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
 
 - Policy -- "why?"; broad, overarching guidance
 - SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
