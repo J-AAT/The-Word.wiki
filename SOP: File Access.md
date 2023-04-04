@@ -31,19 +31,19 @@ This high-level outline captures the essence of the activity, allowing for flexi
 - Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
 - Now revise the flowchart to match the way you have bundled steps and number each steps
 - Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles --
+- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles -- -->
 
-## References:
+References:
 
 The following links were utilized to create this document.
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md)
+- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md) 
 
 ## Definitions:
 
-<!--  [What words are used throughout this document and procedure which have specific meanings that must be respected.] --
+<!-- [What words are used throughout this document and procedure which have specific meanings that must be respected.] -- -->
 
 - Policy -- "why?"; broad, overarching guidance
 - SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
