@@ -1,1 +1,0 @@
-Topologies and Visual Aids
