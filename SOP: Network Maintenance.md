@@ -67,15 +67,14 @@ Before performing network maintenance activities, the following prerequisites mu
 
 ## References:
 
-> [Sources this document pulls from or references, or simply extended reading/documentation on this subject.]
+<!-- > [Sources this document pulls from or references, or simply extended reading/documentation on this subject.] -->
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
 - [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md)
 
 ## Definitions:
-
-> [What words are used throughout this document and procedure which have specific meanings that must be respected.]
+<!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.]  -->
 
 - Policy -- "why?"; broad, overarching guidance
 - SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
