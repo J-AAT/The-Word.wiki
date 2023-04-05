@@ -11,17 +11,17 @@ VPN traffic to the Globex network is allowed.
 Remote access to the network is allowed through a secure connection with multifactor authentication.
 Roles and IP addresses:
 
-Router: 192.168.100.1
+Router: 192.168.1.1
 VPN: 192.168.1.1
 Windows Server: 192.168.100.1
 Network Infrastructure and Configuration Details:
 | Device            | IP Address        | Subnet Mask     | Role             |
 |-------------------|------------------|------------------|------------------|
-| Router            | 192.168.100.1    | 255.255.255.0  | Gateway, Firewall  |
+| Router            | 192.168.1.1    | 255.255.255.0  | Gateway, Firewall  |
 | VPN               | 192.168.1.1      | 255.255.255.0  | VPN Tunnel         |
 | Windows Server    | 192.168.100.1    | 255.255.255.0  | DNS, DHCP server   |
-| Switch            | 192.168.100.2-253| 255.255.255.0  | Network switch     |
 | Sales Department  | 192.168.100.2-10 | 255.255.255.0  | End user           |
 | Engineering Department    | 192.168.100.11-19| 255.255.255.0  | End user   |
 | Operations Department     | 192.168.100.21-29| 255.255.255.0  | End user   |
 | Marketing Department      | 192.168.100.31-39| 255.255.255.0  | End user   |
+
