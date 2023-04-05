@@ -4,29 +4,29 @@
 
 <!-- This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format. -->
 
-The purpose of this SOP is to provide a structured approach to maintaining and optimizing the organization's network infrastructure ensuring a stable, secure, and high-performing environment for users and business operations.
+The purpose of this SOP is to provide a structured approach for maintaining and optimizing the organization's network infrastructure ensuring a stable, secure, and high-performing environment for all operations.
 
 ## Scope:
 
 <!-- [What areas of the organization will be affected.] -->
 
 This SOP applies to all network maintenance, scheduled and unscheduled, activities carried out by the IT department within the organization such as:
-+ hardware replacements
-+ firmware updates
-+ configuration optimizations
++ Hardware replacements
++ Firmware updates
++ Configuration optimizations
 
 
 ## Responsibilities:
 
 <!-- > [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.] -->
 
-The following areas of responsibility are associated with the Network Maintenance SOP:
+The following areas of responsibility are: 
 
 + Implementing: The IT department is responsible for implementing the Network Maintenance SOP, ensuring the stability and performance of the organization's network infrastructure.
-+ Maintaining & Updating: The IT department is tasked with maintaining and updating the SOP as needed, adapting to evolving technological and organizational needs.
-+ Following: All staff members are obligated to report any network-related issues to the IT department for prompt resolution.
-+ Reviewing: Periodic reviews of the SOP will be conducted by the IT security team to identify potential improvements and areas of concern.
-+ Collaborating: The IT security team and management will work together during reviews to ensure that the SOP remains effective and up-to-date.
++ Maintaining & Updating: The IT department is tasked with maintaining and updating the SOP as needed, and adapt to the constant change in technological and organizational needs.
++ Following: All staff members are mandated to report any network-related issues to the IT department for resolving.
++ Reviewing: Periodic reviews of the SOP will be done by the IT security team to identify potential improvements and areas of concern.
++ Collaborating: The IT security team and management will work cohesively during reviews to ensure that the SOP remains effective and up-to-date with current technology and organization needs.
 
 ## Prerequisites:
 
@@ -35,10 +35,10 @@ The following areas of responsibility are associated with the Network Maintenanc
 Before performing network maintenance activities, the following prerequisites must be met:
 
 + Network Diagrams: The IT department must have access to necessary network diagrams, providing an overview of the organization's network infrastructure.
-+ Device Configurations: A comprehensive list of device configurations should be available to the IT department for reference and modification as needed.
-+ Resource Inventory: A detailed inventory of hardware and software resources is required to ensure proper management during maintenance activities.
++ Device Configurations: A list of device configurations should be available to the IT department for reference and modification as needed.
++ Resource Inventory: A thorough inventory of hardware and software resources is required to ensure proper management during maintenance activities.
 + Authorization: The IT department must have proper authorization to access and modify network equipment and settings.
-+ Communication Plan: A well-defined communication plan must be in place to notify relevant stakeholders about planned maintenance activities and potential service disruptions.
++ Communication Plan: A communication plan must be in place to notify company executives about planned maintenance activities and potential service disruptions.
 
 ## Procedure:
 
@@ -53,8 +53,8 @@ Before performing network maintenance activities, the following prerequisites mu
 
 The procedure for executing network maintenance consists of the following sequence of steps:
 
-+ IT department reviews network performance metrics, incident reports, and other relevant information to identify potential areas requiring maintenance or upgrades.
-+ A maintenance plan is developed, outlining the scope of work, required resources, and a schedule for completion. This plan is shared with relevant stakeholders to minimize disruptions and ensure smooth execution.
++ IT department reviews network performance(compared to baseline), incident reports, and other relevant information to identify potential areas requiring maintenance or upgrades.
++ A maintenance plan is developed, outlining the scope of work, required resources, and a schedule for completion. This plan is shared with company executives to minimize disruptions and ensure smooth execution.
 + The IT department performs maintenance activities, such as updating firmware, replacing faulty hardware, or optimizing configurations, adhering to the maintenance plan and industry best practices.
 
 ## References:
