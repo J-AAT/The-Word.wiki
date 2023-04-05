@@ -2,11 +2,16 @@
 
 ## Purpose:
 
- The purpose of this procedure is to set in place the method for file access in the network. All users of the network will comply with methods set in place below. Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
+ The purpose of the procedure is to:
++ set in place the method for file access in the network. 
++ All users of the network will comply with methods set in place below. 
++ Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
 
 ## Scope:
 
-This document covers the entirety of EnergyWises users, and outside entities who need to gain case by case access to the network resources.
+This document covers:
++ The entirety of EnergyWises users 
++ Outside entities who need to gain case by case access to the network resources.
 
 ## Responsibilities:
 
