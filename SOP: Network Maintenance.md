@@ -1,5 +1,3 @@
-# [Template] SOP:
-
 ## Purpose:
 
 <!-- > [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.] -->
