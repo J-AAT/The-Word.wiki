@@ -83,6 +83,6 @@ Before performing network maintenance activities, the following prerequisites mu
 
 ## Revision History:
 
-+ 3/12/2021 -- "SOP_Template.md" created by Ethan Denny
-+ 4/4/2023 -- "SOP_Template.md" changed to "SOP: Network Maintenance.md" by JAAT (Tyler Housden)
-+ 4/4/2023 -- "SOP: File Access.md" implemented by JAAT (Tyler Housden)
++ 3/12/2021 -- "SOP_Template" created by Ethan Denny
++ 4/4/2023 -- "SOP_Template" changed to "SOP: Network Maintenance" by JAAT (Tyler Housden)
++ 4/4/2023 -- "SOP: Network Maintenance" implemented by JAAT (Tyler Housden)
