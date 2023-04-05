@@ -15,7 +15,8 @@ This document covers:
 
 ## Responsibilities:
 
- The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving organizational needs.
+ The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving
+ organizational needs.
 
 
 ## Prerequisites:
@@ -24,10 +25,10 @@ Before executing the Network File Access SOP, users must possess a valid login c
 
 ## Procedure:
 
- The procedure for accessing network files consists of the following steps:
-1. Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
-2. Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
-3. After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
+The procedure for accessing network files consists of the following steps:
++ Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
++ Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
++ After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
 
 This high-level outline captures the essence of the activity, allowing for flexibility in the implementation details, which may evolve as technology and organizational needs change.]
 
