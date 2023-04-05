@@ -25,7 +25,8 @@ First responsibility falls to the Hiring Manager, they will run provide info to 
 - [8 Standard Operating Procedure SOP Examples](https://www.indeed.com/career-advice/career-development/example-of-sop)
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-- I also used ChatGPT.
+- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md) 
+- [ChatGPT](https://chat.openai.com/chat)
 ## Definitions:
 
 - Onboarding -- "integrating a new employee into an organization"
@@ -36,5 +37,6 @@ First responsibility falls to the Hiring Manager, they will run provide info to 
 
 ## Revision History:
 
-2/12/2021 -- "SOP_Template.md" created by Ethan Denny
-4/4/2023 -- "SOP_Template.md" changed to "SOP: Onboarding Employees" by J-AAT (Alexander Echols)
++ 2/12/2021 -- "SOP_Template" created by Ethan Denny
++ 4/4/2023 -- "SOP_Template" changed to "SOP: Onboarding Employees" by J-AAT (Alexander Echols)
++ 4/4/2023 -- "SOP: File Access" implemented by JAAT (Alexander Echols)
