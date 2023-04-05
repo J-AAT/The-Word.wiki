@@ -63,7 +63,8 @@ The procedure for executing network maintenance consists of the following sequen
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
-- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md) 
+- [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md)
+- [ChatGPT](https://chat.openai.com/chat/) - Used for grammatical corrections
 
 ## Definitions:
 

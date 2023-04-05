@@ -15,13 +15,22 @@ This document covers:
 
 ## Responsibilities:
 
- The IT department is responsible for implementing, maintaining, and updating the Network File Access Standard Operating Procedure (SOP), ensuring its efficiency and security. All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity. Regular reviews of the SOP will be conducted by the IT security team in collaboration with management to identify potential improvements and adapt to evolving
- organizational needs.
++ Implementing: The IT department is responsible for implementing the Network File Access SOP, ensuring its efficiency and security.
++ Maintaining & Updating: The IT department is tasked with maintaining and updating the SOP as needed, adapting to evolving technological and organizational needs.
++ Following: All network users are obligated to follow the established guidelines to protect sensitive information and maintain system integrity.
++ Reviewing: Regular reviews of the SOP will be conducted by the IT security team to identify potential improvements and areas of concern.
++ Collaborating: The IT security team and management will work together during reviews to ensure that the SOP remains effective and up-to-date.
 
 
 ## Prerequisites:
 
-Before executing the Network File Access SOP, users must possess a valid login credential and have proper authorization for accessing the specific network resources in question. Additionally, the IT department must maintain up-to-date security standards to facilitate secure file access. An organized system for managing access permissions and a clearly defined data classification scheme are prerequisites to ensure that sensitive information is protected and accessible only to authorized personnel.
+Before executing the Network File Access SOP, the following prerequisites must be met:
+
++ Login Credentials: Users must possess a valid login credential to access network resources.
++ Authorization: Users must have proper authorization for accessing the specific network resources in question.
++ Security Standards: The IT department must maintain up-to-date security standards to facilitate secure file access.
++ Access Permissions: An organized system for managing access permissions is required to control user access to network resources.
++ Data Classification: A clearly defined data classification scheme is necessary to ensure that sensitive information is protected and accessible only to authorized personnel.
 
 ## Procedure:
 
