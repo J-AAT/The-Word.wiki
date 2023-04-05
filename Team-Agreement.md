@@ -49,10 +49,10 @@ Google Doc - We have established a Google doc to act as a main place for documen
 Discord - we have a team chat in Discord to collaborate as a backup incase Slack or Remo go down
 Remo - Remo will be used as a gathering point for project progression during business hours. It will also allow us to share screens to collaborate on parts of the project simultaneously. 
 The members are available during the following hours:
-Alexander 0700 PST-1900 PST
-Andrew 0800-2000 PST
-Tyler 0900-1900 PST
-Emilio 0900-1900 PST
++ Alexander 0700 PST-1900 PST
++ Andrew 0800-2000 PST
++ Tyler 0900-1900 PST
++ Emilio 0900-1900 PST
 
 We will take breaks as needed. With all of us living in different places with different responsibilities, we will trust each other to take breaks when needed and not abuse this system. If we feel like the system is being abused we will refer to our “conflict resolution” section of this document
 
