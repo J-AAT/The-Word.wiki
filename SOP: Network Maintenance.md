@@ -1,5 +1,4 @@
 ## Purpose:
-
 <!-- > [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.] -->
 
 <!-- This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format. -->
@@ -13,7 +12,6 @@ The purpose of the procedure is to:
 + Support Compliance: Ensure the organization's network maintenance processes adhere to relevant industry regulations and compliance requirements.
 
 ## Scope:
-
 <!-- [What areas of the organization will be affected.] -->
 
  The scope of the Network Maintenance Standard Operating Procedure (SOP) encompasses:
@@ -26,7 +24,6 @@ The purpose of the procedure is to:
 + Documentation: The maintenance and updating of network documentation, such as network diagrams, device configurations, and inventory records.
 
 ## Responsibilities:
-
 <!-- > [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.] -->
 
 The following areas of responsibility are associated with the Network Maintenance Standard Operating Procedure (SOP):
@@ -38,7 +35,6 @@ The following areas of responsibility are associated with the Network Maintenanc
 + Collaborating: The IT security team and management will work together during reviews to ensure that the SOP remains effective and up-to-date.
 
 ## Prerequisites:
-
 <!-- > [The information, resources, permissions, etc. required to execute this procedure.] -->
 
 Before performing network maintenance activities, the following prerequisites must be met:
@@ -50,7 +46,6 @@ Before performing network maintenance activities, the following prerequisites mu
 + Communication Plan: A well-defined communication plan must be in place to notify relevant stakeholders about planned maintenance activities and potential service disruptions.
 
 ## Procedure:
-
 <!-- > [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
 
 - Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
@@ -66,7 +61,6 @@ Before performing network maintenance activities, the following prerequisites mu
 + The IT department performs maintenance activities, such as updating firmware, replacing faulty hardware, or optimizing configurations, adhering to the maintenance plan and industry best practices.
 
 ## References:
-
 <!-- > [Sources this document pulls from or references, or simply extended reading/documentation on this subject.] -->
 
 - [So, You Want to Write an SOP?](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
