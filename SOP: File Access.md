@@ -1,6 +1,9 @@
 # SOP: File Access
 
 ## Purpose:
+<!-- > [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.] -->
+
+<!-- This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format. -->
 
  The purpose of the procedure is to:
 + set in place the method for file access in the network. 
@@ -8,12 +11,14 @@
 + Failure to follow the methods can result in implicating the network security, and creating exploits for ill-intent.
 
 ## Scope:
+<!-- [What areas of the organization will be affected.] -->
 
 This document covers:
 + The entirety of EnergyWises users 
 + Outside entities who need to gain case by case access to the network resources.
 
 ## Responsibilities:
+<!-- > [Who is responsible for implementing, following, reviewing, maintaining, and updating this policy.] -->
 
 + Implementing: The IT department is responsible for implementing the Network File Access SOP, ensuring its efficiency and security.
 + Maintaining & Updating: The IT department is tasked with maintaining and updating the SOP as needed, adapting to evolving technological and organizational needs.
@@ -23,6 +28,7 @@ This document covers:
 
 
 ## Prerequisites:
+<!-- > [The information, resources, permissions, etc. required to execute this procedure.] -->
 
 Before executing the Network File Access SOP, the following prerequisites must be met:
 
@@ -33,20 +39,21 @@ Before executing the Network File Access SOP, the following prerequisites must b
 + Data Classification: A clearly defined data classification scheme is necessary to ensure that sensitive information is protected and accessible only to authorized personnel.
 
 ## Procedure:
+<!-- > [The outline of the activities or sequence of steps for performing the procedure. This should not be overly detailed -- let it capture the shape of the activity to be performed, regardless of how the details of its implementation might change.]
+
+- Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
+- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
+- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
+- Now revise the flowchart to match the way you have bundled steps and number each steps
+- Write a concise, focused description for each step
+- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles -->
 
 The procedure for accessing network files consists of the following steps:
 + Users initiate a connection to the network through an approved device, ensuring that they are in compliance with the organization's security policies.
 + Upon connection, the captive portal with RADIUS authentication is presented, prompting users to enter their credentials.
 + After successful authentication, users are granted access to the network resources and file shares available on the Windows Server Domain Controller, in accordance with their assigned permissions and access levels.
 
-This high-level outline captures the essence of the activity, allowing for flexibility in the implementation details, which may evolve as technology and organizational needs change.]
-
-<!-- - Begin with a flow chart map of the parts of the procedure being defined. This will become your outline
-- Bundle closely related tasks together for concision, especially if they always occur together/in sequence without much deviation
-- Work to have 5-7 tasks -- too few and it's not worth reading; too many and it's too hard to read. This is about parsing.
-- Now revise the flowchart to match the way you have bundled steps and number each steps
-- Write a concise, focused description for each step
-- Add a brief opening overview paragraph to describe the topic , inputs, outputs, expected results, and involved roles -- -->
+This high-level outline captures the essence of the activity, allowing for flexibility in the implementation details, which may evolve as technology and organizational needs change.
 
 References:
 

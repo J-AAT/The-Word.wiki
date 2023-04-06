@@ -1,10 +1,9 @@
-# [Template] SOP:
+# SOP: Network Traffic Monitoring
 
 ## Purpose:
 
-<!-- > [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.] -->
-
-<!-- This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format. -->
+<!-- > [The purpose or rational for the procedure. If there are policies or standards which this procedure exists to meet, reference them here.] 
+This document will answer the question "How will you write and organize your SOPs?" while also serving as an example of the format. -->
 
 The purpose of this SOP is to provide guidelines for monitoring, analyzing, and identifying potential issues or threats within the organization's network. Ensuring a secure, stable, and efficient network environment for users and business operations.
 
@@ -62,6 +61,7 @@ The procedure for executing network traffic monitoring consists of the following
 - [37 Best Standard Operating Procedure (SOP) Templates](https://templatelab.com/sop-templates/)
 - [SOP-example-template.md](https://github.com/codefellows/seattle-ops-301d6/blob/main/class-15/SOP-example-template.md) 
 - [ChatGPT](https://chat.openai.com/chat)
+
 ## Definitions:
 
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
