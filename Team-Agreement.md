@@ -10,26 +10,28 @@ Each Teammate is expected to attend to their duties and responsibilities during 
 Effective utilization of Teammate skill sets will be used to achieve a common goal. Use of an open discussion policy that fosters task completion, general understanding of what is needed and or required to accomplish tasks at hand and those that may arise. Understand that delegation of tasks will be used as appropriate. Effectively communicate with one another to ensure successful completion and assisting where and when needed.
 
 ### Teammates identified key strengths.
-Alexander:
++ Alexander:
 “My strengths would be curiosity, persistence, and collaboration, 
 I do need to work on ‘handling ambiguity, and incorporating a bit more creativity into my work specifically with scripting. I believe that will come from doing more and more scripting.
-Tyler:
++ Tyler:
 “My key strengths are analytical thinking, persistence, troubleshooting, and collaboration.
 I would like to work on my ability to put creative thought into actual products.”
-Andrew:
++ Andrew:
 “My key strengths include critical thinking and decision making, persistence, discipline, humility. I would like to work on my overall roundability.”
-Emilio: 
++ Emilio: 
 “My key strengths include confidence in presentation, concise communication, and situational observation and interpretation. 
 
 I would like to continue improving my technical ability so as to grow my presentational capabilities.
 
 ### WORK PLAN
 Teammates agree that upon receiving projects, tasks will be identified, delegated out and agree to make individual updates through daily follow ups at the beginning or end of the working hour windows (morning and afternoon). Teammates will collectively use the Six Sigma methodology when approaching projects, by doing the following:
-Define: Outline the problem, goals, and deliverables for the project.
-Measure: The team measures the initial performance of the process. These statistical measures make up a list of potential inputs.
-Analyze: The team analyzes the process by isolating each guideline requirement to ensure it is fulfilled appropriately.
-Improve: The team works from there to improve performance. Seek to exceed requirements.
-Control: The group adds controls to the process to ensure it does not regress and become ineffective once again.
++ Define: Outline the problem, goals, and deliverables for the project.
++ Measure: The team measures the initial performance of the process. These statistical measures make up a list of potential inputs.
++ Analyze: The team analyzes the process by isolating each guideline requirement to ensure it is fulfilled appropriately.
++ Improve: The team works from there to improve performance. Seek to exceed requirements.
++ Control: The group adds controls to the process to ensure it does not regress and become ineffective once again.
+
+
 At the end of each day, we will have a quick (AAR) after action review, to go over what went well, what we need to fix, and what we want to accomplish the next day. 
 We will utilize Trello for our project management tool.
 Tasks will be delegated each day after group collaboration. 
