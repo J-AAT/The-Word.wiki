@@ -1,1 +1,1 @@
-![](https://github.com/J-AAT/The-Word/blob/main/PW3Topology.jpg "Topology")
+![](https://github.com/J-AAT/The-Word/blob/main/PW3Topology3.jpg "Topology")
