@@ -1,7 +1,9 @@
 Subnets and IP Addressing:
 
 All departments are on the same subnet with the IP address range of 192.168.1.0/24.
+The Default Gateway/Router is statically assigned the IP address of 192.168.1.1.
 The Windows server acts as the DNS and DHCP server and has a static IP address of 192.168.1.100.
+The EnergyWise File server will perform the role of storing the networks file resources and has a a static IP of 192.168.1.101.
 DHCP range for the users is set from 192.168.1.2 to 192.168.1.254, with a lease time of 24 hours.
 Firewall Rules:
 
