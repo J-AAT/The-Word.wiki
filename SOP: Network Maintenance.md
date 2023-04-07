@@ -73,9 +73,15 @@ Before performing network maintenance activities, the following prerequisites mu
 ## Definitions:
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.]  -->
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
++ Network Infrastructure: The collection of hardware and software components that enable connectivity, communication, and management of an organization's network, including switches, routers, firewalls, and other networking devices.
++ Hardware Maintenance: The process of repairing, replacing, and upgrading physical components of a network, such as switches, routers, and servers, to ensure optimal performance and stability.
++ Software Maintenance: The process of updating and patching network-related software, including firmware, operating systems, and network management tools, to address vulnerabilities, enhance functionality, and maintain compatibility with other systems.
++ Configuration Management: The systematic approach to managing and optimizing network device configurations, including the review and update of settings to ensure optimal performance, security, and compliance with industry standards.
++ Incident Response: The process of identifying, investigating, and resolving network-related issues and incidents, including troubleshooting, root cause analysis, and the implementation of corrective measures.
++ Network Diagrams: Visual representations of a network's components and their interconnections, used to provide an overview of the network infrastructure and facilitate troubleshooting, maintenance, and planning activities.
++ Device Configurations: The specific settings and parameters associated with individual network devices, such as routers and switches, which determine their behavior and functionality within the network.
++ Resource Inventory: A detailed record of an organization's hardware and software assets, including the type, quantity, location, and other relevant information, used to facilitate effective management and maintenance activities.
++ Authorization: The process of granting or denying access to specific network resources and settings based on the user's role, permissions, and other factors.
 
 ## Revision History:
 

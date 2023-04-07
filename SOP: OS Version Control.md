@@ -71,12 +71,12 @@ Perform regular vulnerability assessments:
 ## Definitions:
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
 
-- OS control policy -- A policy that covers the installation, configuration, and maintenance of the operating system
-- OS instances -- Instances of the operating system in the organization's IT infrastructure
-- Standard OS configurations -- Standard configurations for all instances of the operating system in the organization's IT infrastructure
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
++ OS Version Control: The process of managing and maintaining different versions of an operating system within an organization's IT infrastructure to ensure the integrity, availability, and confidentiality of the organization's information system, data, and resources.
++ IT Manager: The individual responsible for overseeing the organization's IT department, including implementing, reviewing, and updating policies and procedures related to IT infrastructure and systems.
++ System Administrator: The individual responsible for the installation, configuration, maintenance, and operation of an organization's IT infrastructure, including operating systems, hardware, and software.
++ Change Management Process: A structured approach to managing changes within an organization's IT infrastructure, including changes to operating systems, hardware, and software. This process typically involves testing, documentation, and approval before implementation.
++ Vulnerability Assessment: The process of identifying, quantifying, and prioritizing vulnerabilities in an organization's IT infrastructure, including operating systems, hardware, and software. This process helps organizations to address potential security risks and maintain the integrity, availability, and confidentiality of their information system, data, and resources.
++ Audit Logs: Records of user activity and system events within an organization's IT infrastructure, including actions performed by users, changes to the operating system, and other system events. These logs are typically reviewed regularly to identify unauthorized changes, security breaches, or other anomalies.
 
 ## Revision History:
 - 2/12/2021 -- "SOP_Template.md" created by Ethan Denny

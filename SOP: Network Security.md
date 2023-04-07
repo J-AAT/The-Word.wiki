@@ -72,9 +72,15 @@ The procedure for executing network maintenance consists of the following sequen
 
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
 
-+ Firmware: Permanent software programmed into hardware devices, which controls their basic functions.
-+ Network Infrastructure: The hardware and software components required to interconnect and manage computer systems and related devices within an organization.
++ Network Security: The practice of protecting an organization's network infrastructure, data, and assets from unauthorized access, misuse, or destruction.
+Firmware: Permanent software programmed into hardware devices that control their basic functions.
++ Network Infrastructure: The collection of hardware and software components necessary for interconnecting and managing computer systems and related devices within an organization.
 + Configuration: The arrangement of settings that determine how a device or software operates.
++ Scheduled Maintenance: Maintenance activities that are planned and carried out at regular intervals or according to a predetermined schedule.
++ Unscheduled Maintenance: Maintenance activities that are not planned and are carried out in response to an unexpected event or issue.
++ IT Department: The team or division within an organization responsible for managing its information technology infrastructure, including network systems, hardware, and software.
++ IT Security Team: A specialized group within the IT department responsible for ensuring the security of an organization's network infrastructure, data, and assets.
++ Company Executives: The senior management team within an organization, responsible for making high-level decisions and overseeing overall operations.
 
 ## Revision History:
 

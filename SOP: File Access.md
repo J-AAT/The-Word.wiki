@@ -68,9 +68,10 @@ The following links were utilized to create this document.
 
 <!-- [What words are used throughout this document and procedure which have specific meanings that must be respected.] -- -->
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
++ RADIUS Authentication: Remote Authentication Dial-In User Service (RADIUS) is a networking protocol that provides centralized authentication, authorization, and accounting for users who connect to a network. It is commonly used to manage access to network resources.
++ Windows Server Domain Controller: A server that manages security and access permissions for resources within a Windows network domain. The domain controller helps maintain a centralized, organized system for managing user accounts and access to shared resources.
++ Data Classification: The process of organizing data into categories based on its sensitivity and the level of protection required. This helps organizations to manage access to sensitive information and ensure that only authorized personnel can access certain types of data.
++ Network File Access: The ability to access files stored on a computer or server within a network. This can include accessing shared folders, downloading or uploading files, or working on files stored on remote servers.
 
 ## Revision History:
 

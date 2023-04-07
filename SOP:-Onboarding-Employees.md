@@ -52,11 +52,14 @@ First responsibility falls to the Hiring Manager, they will provide info to the 
 ## Definitions:
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
 
-- Onboarding -- "integrating a new employee into an organization"
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
-- Onboarding -- "integrating a new employee into an organization"
++ Hiring Manager: The individual responsible for the recruitment and selection of new employees within an organization. They work closely with HR and IT departments during the onboarding process.
++ IT Department: The department within an organization responsible for managing and maintaining the organization's IT infrastructure, including hardware, software, and network systems.
++ HR Department: The department within an organization responsible for managing human resources, including recruitment, employee relations, payroll, and benefits administration.
++ Active Directory: A directory service developed by Microsoft for Windows domain networks that is used for managing and organizing computer, user, and group information.
++ Onboarding Script: A pre-written set of instructions or code used by the IT department to automate the creation and setup of new user accounts and permissions within an organization's IT infrastructure.
++ Permissions: The level of access granted to a user or group within an organization's IT infrastructure, determining what resources and actions they are allowed to perform.
++ Role: The specific position or job function held by an employee within an organization. Roles often determine the permissions and access granted to a user within the organization's IT infrastructure.
++ Location: The physical or geographical location of an employee within an organization. This can affect the permissions and access granted to a user within the organization's IT infrastructure.
 
 ## Revision History:
 

@@ -53,9 +53,13 @@ This procedure applies to all employees who have access to company resources, in
 ## Definitions:
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.]  -->
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
++ Offboarding: The process of managing the tasks and procedures that must be completed when an employee leaves an organization, including revoking access to company resources, collecting company devices, and ensuring data security.
++ Human Resources (HR) Department: The team or division within an organization responsible for managing employee-related matters, including hiring, compensation, benefits, performance evaluation, and termination.
++ IT Department: The team or division within an organization responsible for managing its information technology infrastructure, including network systems, hardware, and software.
++ Access Credentials: The combination of a username and password, or other authentication methods, that allows an individual to access a specific system or application.
++ Company Resources: Assets owned by an organization that employees use to perform their job functions, including systems, data, applications, facilities, and equipment.
++ System and Application Management Tools: Software solutions used by IT departments to manage, monitor, and secure an organization's IT infrastructure, applications, and user accounts.
++ Device Inventory System: A database or system used by an organization to track and manage its hardware assets, such as laptops, mobile phones, and tablets.
 
 ## Revision History:
 

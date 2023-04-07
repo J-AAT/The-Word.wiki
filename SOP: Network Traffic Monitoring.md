@@ -66,9 +66,13 @@ The procedure for executing network traffic monitoring consists of the following
 
 <!-- > [What words are used throughout this document and procedure which have specific meanings that must be respected.] -->
 
-- Policy -- "why?"; broad, overarching guidance
-- SOP -- "what, when, why"; could be multiple SOPs to support a specific policy
-- Work Instructions -- "how"; in-depth, step-by-step directions for a particular task
++ Network Traffic Monitoring: The process of observing and analyzing the flow of data within an organization's network in order to identify potential issues, threats, or areas for optimization.
++ Wireshark: A widely-used, open-source network protocol analyzer that allows users to capture and interactively browse the traffic running on a computer network.
++ Nmap: A free and open-source network scanner used to discover hosts and services on a computer network, providing information about the devices and their configurations.
++ Network Diagrams: Visual representations of an organization's network infrastructure, displaying the relationships between different devices and components.
++ IT Department: The team or division within an organization responsible for managing its information technology infrastructure, including network systems, hardware, and software.
++ IT Security Team: A specialized group within the IT department responsible for ensuring the security of an organization's network infrastructure, data, and assets.
++ Authorization: The process of granting or denying access to a network resource based on the user's credentials and the permissions associated with those credentials.
 
 ## Revision History:
 
