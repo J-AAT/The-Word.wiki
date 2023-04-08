@@ -1,5 +1,5 @@
 Subnets and IP Addressing:
-
+The subnet mask of 255.255.255.0 was chosen to handle the 40+ users that need IP addresses while allowing room for scalability with the 254 total IP address that a /24 CIDR can handle.
 All departments are on the same subnet with the IP address range of 192.168.1.0/24.
 The Default Gateway/Router is statically assigned the IP address of 192.168.1.1.
 The Windows server acts as the DNS and DHCP server and has a static IP address of 192.168.1.100.
